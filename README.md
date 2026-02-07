@@ -1,6 +1,6 @@
 # Claude-Codex Bridge
 
-A bidirectional Claude Code skill that enables AI-to-AI code comparison and review between Claude and OpenAI's Codex/o3-mini.
+A bidirectional skill that enables AI-to-AI code comparison and review between Claude Code and OpenAI's Codex.
 
 ## Features
 
